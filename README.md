@@ -1,16 +1,16 @@
-## Hi there 👋
+# Junyoung Cho
 
-<!--
-**JunyoungCho07/JunyoungCho07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+KAIST undergrad. Cybersecurity track.
 
-Here are some ideas to get you started:
+## Interests
+- Hacking
+- AI
+- ML / Reinforcement Learning
+- Cybersecurity, cryptography
+- Open source
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contact
+- Email: [chojunyoung070523@gmail.com](mailto:chojunyoung070523@gmail.com)
+- Public key: https://github.com/JunyoungCho07.gpg
+- PGP fingerprint: `55DF 1D03 939E 8071 57D4 2293 E813 13B5 B651 B0D9`
+
